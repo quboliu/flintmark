@@ -18,6 +18,8 @@
 
 在同一个 VS Code 标签页里阅读和编辑笔记。文件保留为普通 Markdown，可以用 Obsidian 打开，也可以在 Git 中查看改动。
 
+完整的功能图解和设置说明见 **[Flintmark 使用手册](docs/user-guide.zh-CN.md)**。
+
 ![实时预览中的 Markdown 笔记、插图和提示块](media/shots/zh-CN/hero.png)
 
 ## 安装

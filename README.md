@@ -18,6 +18,8 @@
 
 Read and edit a note in one VS Code tab. Your files stay plain Markdown, ready to open in Obsidian or review in Git.
 
+For illustrated walkthroughs of every feature and setting, see the **[Flintmark User Manual](docs/user-guide.md)**.
+
 ![A note with an embedded diagram and a callout in Live Preview](media/shots/hero.png)
 
 ## Install
