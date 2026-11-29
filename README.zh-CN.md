@@ -32,22 +32,40 @@ code --install-extension quboliu.flintmark
 
 ## 就地编辑
 
-点击标题或粗体文字即可修改 Markdown 标记，移开光标后恢复排版。任务可以直接勾选，表格单元格也能直接编辑。
+点击标题或粗体文字即可修改 Markdown 标记，移开光标后恢复排版。
 
 ![正在编辑的粗体文字显出 Markdown 标记](media/shots/zh-CN/editing.png)
 
+**Properties** 面板把笔记开头的 YAML 显示为属性，可以直接查看日期、列表和标签。
+
+![Properties 面板中的作者、日期和标签](media/shots/zh-CN/properties.png)
+
 ## 在笔记库中导航
 
-输入 `[[` 即可链接到另一篇笔记。用 **Outline** 跳到标题，用 **Todo** 定位待办，用 **Backlinks** 查看哪些笔记引用了当前文件。
+输入 `[[` 后，从候选列表选择笔记即可插入双链。
+
+![输入两个左方括号后出现笔记名补全列表](media/shots/zh-CN/autocomplete.png)
+
+用 **Outline** 跳到标题，用 **Todo** 定位待办，用 **Backlinks** 查看哪些笔记引用了当前文件。
 
 ![笔记旁显示大纲、待办和反向链接](media/shots/zh-CN/navigation.png)
 
 ## 技术笔记
 
-Mermaid 图、KaTeX 公式、带语法高亮的代码块和图片都能在正文中直接显示。
+用 `$…$` 写行内公式，`$$…$$` 写独立公式，KaTeX 会在正文中排版。
 
-![笔记中渲染的 Mermaid 消息时序图](media/shots/zh-CN/mermaid.png)
+![KaTeX 排版的行内表达式和两条独立公式](media/shots/zh-CN/math.png)
+
+在 `mermaid` 代码围栏里描述流程或消息顺序，图就会显示在笔记中。
+
+![用 Mermaid 绘制的两进程消息时序图](media/shots/zh-CN/mermaid.png)
+
+## AI 编辑
+
+选中文字后，点 **Edit** 会在源码中选中同一段，点 **Add to Chat** 可将它附加到 Copilot 或 Cursor 的聊天中。
+
+![实时预览和源码编辑器并排显示同一段选区](media/shots/zh-CN/ai-source.png)
 
 <a name="设置"></a>
 
-[使用手册](docs/user-guide.zh-CN.md) · [设置](docs/user-guide.zh-CN.md#设置) · [AI 编辑](docs/user-guide.zh-CN.md#把选区交给-ai) · [版本记录](CHANGELOG.md)
+[使用手册](docs/user-guide.zh-CN.md) · [设置](docs/user-guide.zh-CN.md#设置) · [版本记录](CHANGELOG.md)

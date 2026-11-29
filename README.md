@@ -32,22 +32,40 @@ Open a Markdown file and run **Flintmark: Switch to Live View** from the Command
 
 ## Edit in place
 
-Click a heading or a bold phrase to edit its Markdown. Move the cursor away to see it rendered again. Task checkboxes and table cells are editable too.
+Click a heading or a bold phrase to edit its Markdown. Move the cursor away to see it rendered again.
 
-![The bold markers appear around the phrase being edited](media/shots/editing.png)
+![Bold markers around the phrase being edited](media/shots/editing.png)
+
+The **Properties** panel turns YAML frontmatter into readable fields for dates, lists, and tags.
+
+![The Properties panel showing authors, a date, and tags](media/shots/properties.png)
 
 ## Navigate a vault
 
-Type `[[` to link to another note. Use **Outline** to jump to a heading, **Todo** to find a task, and **Backlinks** to see which notes link here.
+Type `[[` and choose a note from the workspace to insert a wikilink.
+
+![Note names suggested after typing two opening brackets](media/shots/autocomplete.png)
+
+Use **Outline** to jump to a heading, **Todo** to find a task, and **Backlinks** to see which notes link here.
 
 ![Outline, Todo, and Backlinks beside the open note](media/shots/navigation.png)
 
 ## Technical notes
 
-Render Mermaid diagrams, KaTeX equations, highlighted code blocks, and images alongside the text.
+KaTeX renders `$…$` inline and `$$…$$` as a display equation.
 
-![A Mermaid sequence diagram rendered inside the note](media/shots/mermaid.png)
+![An inline expression and two display equations typeset with KaTeX](media/shots/math.png)
+
+A `mermaid` code fence renders a diagram inside the note.
+
+![A Mermaid sequence diagram with two processes exchanging a message](media/shots/mermaid.png)
+
+## AI editing
+
+Select a passage and choose **Edit** to open it in source, or **Add to Chat** to attach it to Copilot or Cursor chat.
+
+![The same passage selected in Live Preview and the source editor](media/shots/ai-source.png)
 
 <a name="settings"></a>
 
-[User manual](docs/user-guide.md) · [Settings](docs/user-guide.md#settings) · [AI editing](docs/user-guide.md#use-a-selection-with-ai) · [Changelog](CHANGELOG.md)
+[User manual](docs/user-guide.md) · [Settings](docs/user-guide.md#settings) · [Changelog](CHANGELOG.md)
