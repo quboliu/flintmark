@@ -8,8 +8,12 @@ coverage/
 # Claude Code worktrees / local agent state
 .claude/
 
-# Internal development & collaboration docs — never published to the public repo
-docs/
+# Only the two public user manuals are tracked under docs/.
+**/docs/*
+!/docs/user-guide.md
+!/docs/user-guide.zh-CN.md
+
+# Internal development and collaboration files
 CONTEXT.md
 examples/
 
