@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="259" viewBox="0 0 760 259" role="img"><title>多数副本与提交边界</title>
+<rect x="1" y="1" width="758" height="257" rx="13" fill="#f8f4eb" stroke="#ddd5c7"/>
+<rect x="1" y="22" width="4" height="35" rx="2" fill="#2a6e64" stroke="none"/>
+<text x="29" y="41" font-family="HYKongShanKai, Georgia, serif" font-size="25" fill="#243d3a" text-anchor="start" font-weight="normal" font-style="normal">多数副本与提交边界</text>
+<text x="729" y="39" font-family="HYKongShanKai, Georgia, serif" font-size="15" fill="#645e52" text-anchor="end" font-weight="normal" font-style="normal">任期 4</text>
+<line x1="29" y1="58" x2="731" y2="58" stroke="#d5cebf" stroke-width="1"/>
+<text x="209" y="83" font-family="HYKongShanKai, Georgia, serif" font-size="15" fill="#585c52" text-anchor="middle" font-weight="normal" font-style="normal">索引 1</text>
+<text x="343" y="83" font-family="HYKongShanKai, Georgia, serif" font-size="15" fill="#585c52" text-anchor="middle" font-weight="normal" font-style="normal">索引 2</text>
+<text x="477" y="83" font-family="HYKongShanKai, Georgia, serif" font-size="15" fill="#585c52" text-anchor="middle" font-weight="normal" font-style="normal">索引 3</text>
+<text x="611" y="83" font-family="HYKongShanKai, Georgia, serif" font-size="15" fill="#585c52" text-anchor="middle" font-weight="normal" font-style="normal">索引 4</text>
+<circle cx="35" cy="108" r="4" fill="#a65438" stroke="none" stroke-width="1"/>
+<text x="50" y="114" font-family="HYKongShanKai, Georgia, serif" font-size="17" fill="#243d3a" text-anchor="start" font-weight="normal" font-style="normal">S1 · 主节点</text>
+<rect x="151" y="93" width="116" height="30" rx="5" fill="#e7e9dc" stroke="none"/>
+<text x="209" y="114" font-family="HYKongShanKai, Georgia, serif" font-size="16" fill="#243d3a" text-anchor="middle" font-weight="normal" font-style="normal">任期 2 · x</text>
+<rect x="285" y="93" width="116" height="30" rx="5" fill="#e7e9dc" stroke="none"/>
+<text x="343" y="114" font-family="HYKongShanKai, Georgia, serif" font-size="16" fill="#243d3a" text-anchor="middle" font-weight="normal" font-style="normal">任期 3 · y</text>
+<rect x="419" y="93" width="116" height="30" rx="5" fill="#c7dfd4" stroke="none"/>
+<text x="477" y="114" font-family="HYKongShanKai, Georgia, serif" font-size="16" fill="#243d3a" text-anchor="middle" font-weight="normal" font-style="normal">任期 4 · z</text>
+<rect x="553" y="93" width="116" height="30" rx="5" fill="#efdbc7" stroke="none"/>
+<text x="611" y="114" font-family="HYKongShanKai, Georgia, serif" font-size="16" fill="#243d3a" text-anchor="middle" font-weight="normal" font-style="normal">任期 4 · w</text>
+<circle cx="35" cy="150" r="4" fill="#2a6e64" stroke="none" stroke-width="1"/>
+<text x="50" y="156" font-family="HYKongShanKai, Georgia, serif" font-size="17" fill="#243d3a" text-anchor="start" font-weight="normal" font-style="normal">S2 · 从节点</text>
+<rect x="151" y="135" width="116" height="30" rx="5" fill="#e7e9dc" stroke="none"/>
+<text x="209" y="156" font-family="HYKongShanKai, Georgia, serif" font-size="16" fill="#243d3a" text-anchor="middle" font-weight="normal" font-style="normal">任期 2 · x</text>
+<rect x="285" y="135" width="116" height="30" rx="5" fill="#e7e9dc" stroke="none"/>
+<text x="343" y="156" font-family="HYKongShanKai, Georgia, serif" font-size="16" fill="#243d3a" text-anchor="middle" font-weight="normal" font-style="normal">任期 3 · y</text>
+<rect x="419" y="135" width="116" height="30" rx="5" fill="#c7dfd4" stroke="none"/>
+<text x="477" y="156" font-family="HYKongShanKai, Georgia, serif" font-size="16" fill="#243d3a" text-anchor="middle" font-weight="normal" font-style="normal">任期 4 · z</text>
+<line x1="583" y1="150" x2="639" y2="150" stroke="#c5bfaf" stroke-width="1" stroke-dasharray="3 4"/>
+<circle cx="35" cy="192" r="4" fill="#2a6e64" stroke="none" stroke-width="1"/>
+<text x="50" y="198" font-family="HYKongShanKai, Georgia, serif" font-size="17" fill="#243d3a" text-anchor="start" font-weight="normal" font-style="normal">S3 · 从节点</text>
+<rect x="151" y="177" width="116" height="30" rx="5" fill="#e7e9dc" stroke="none"/>
+<text x="209" y="198" font-family="HYKongShanKai, Georgia, serif" font-size="16" fill="#243d3a" text-anchor="middle" font-weight="normal" font-style="normal">任期 2 · x</text>
+<rect x="285" y="177" width="116" height="30" rx="5" fill="#e7e9dc" stroke="none"/>
+<text x="343" y="198" font-family="HYKongShanKai, Georgia, serif" font-size="16" fill="#243d3a" text-anchor="middle" font-weight="normal" font-style="normal">任期 3 · y</text>
+<line x1="449" y1="192" x2="505" y2="192" stroke="#c5bfaf" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="583" y1="192" x2="639" y2="192" stroke="#c5bfaf" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="543" y1="85" x2="543" y2="211" stroke="#a65438" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="29" y1="220" x2="731" y2="220" stroke="#d5cebf" stroke-width="1"/>
+<text x="30" y="244" font-family="HYKongShanKai, Georgia, serif" font-size="15" fill="#575e55" text-anchor="start" font-weight="normal" font-style="normal">索引 3 已复制到两台服务器。索引 4 仅在主节点上。</text>
+</svg>

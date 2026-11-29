@@ -35,27 +35,18 @@ Flintmark 是一个 VS Code Markdown 自定义编辑器。平时看到的是排�
 如果你习惯用 VS Code 打开 Obsidian 知识库，Flintmark 还补上了 wikilink 和标签补全、
 Properties、图片嵌入、Outline、Todo、Backlinks 这些常用功能。
 
-![Flintmark 中打开的技术笔记，包含 Properties、callout、表格和 Go 代码](media/shots/go-pipelines-dark.png)
+![汉仪空山楷排印的《逻辑时钟》阅读笔记与消息因果图](media/shots/zh-CN/hero.png)
 
 ## 实际效果
 
-下面的截图来自仓库代码启动的 VSCodium Extension Development Host。
+下面的中英文阅读笔记取材于 Lamport 的逻辑时钟论文和 Ongaro、Ousterhout 的 Raft 论文，使用汉仪空山楷 W，在 Visual Studio Code 的 Flintmark 编辑区实拍。[浏览全部中英文截图](media/shots/README.md)
 
 ### 深色和浅色主题
 
 Flintmark 跟随 VS Code 当前的颜色模式。切换主题时直接换色，不会重开编辑器，光标和滚动
 位置也不会动。
 
-<table>
-  <tr>
-    <td width="50%"><img src="media/shots/go-pipelines-dark.png" alt="深色主题下的 Flintmark"></td>
-    <td width="50%"><img src="media/shots/go-pipelines-light.png" alt="浅色主题下的 Flintmark"></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>深色</strong></td>
-    <td align="center"><strong>浅色</strong></td>
-  </tr>
-</table>
+![深色主题中的 Raft 笔记，三台服务器的日志按索引对齐](media/shots/zh-CN/raft-dark.png)
 
 ### 点进去就能改
 
@@ -65,12 +56,12 @@ Flintmark 跟随 VS Code 当前的颜色模式。切换主题时直接换色，�
 加粗、斜体、行内代码、删除线和链接都有快捷键。选中一段文字再粘贴 URL，会自动变成
 Markdown 链接。
 
-![在 Flintmark 中编辑任务和 JavaScript 代码块](media/shots/editing.png)
+![在中文笔记里编辑加粗标记，周围文字保持排版](media/shots/zh-CN/editing.png)
 
 输入 `[[` 补全库里的笔记，输入 `#` 补全标签，输入 `[[#` 补全当前笔记的标题。工作区
 文件有变化时，补全列表也会跟着更新。
 
-![Flintmark 中的 wikilink 补全](media/shots/autocomplete.png)
+![Flintmark 中的 wikilink 补全](media/shots/zh-CN/autocomplete.png)
 
 ### Properties
 
@@ -78,7 +69,7 @@ Flintmark 会把简单的 YAML frontmatter 收成 Properties 面板。日期、�
 图标，数组和标签显示为 chips。点击面板即可编辑原始 YAML；遇到暂时解析不了的复杂写法，
 则照原文显示，不会硬套成表格。
 
-![Frontmatter 显示为 Properties 面板](media/shots/properties.png)
+![Frontmatter 显示为 Properties 面板](media/shots/zh-CN/properties.png)
 
 ### Outline、Todo 和 Backlinks
 
@@ -91,60 +82,13 @@ VS Code 内置的 Markdown Outline 读不到 Webview 自定义编辑器，所以
 
 点击 Outline 或 Todo 中的一项，光标会直接跳到实时预览里的对应行。
 
-![笔记旁边同时打开 Outline、Todo 和 Backlinks](media/shots/navigation.png)
+![笔记旁边同时打开 Outline、Todo 和 Backlinks](media/shots/zh-CN/navigation.png)
 
 ### Markdown 渲染
 
-<table>
-  <tr>
-    <td width="50%">
-      <strong>Callout</strong><br>
-      常见 Obsidian callout 类型和别名有各自的配色。<br><br>
-      <img src="media/shots/callouts.png" alt="Note、tip、warning 和 important callout">
-    </td>
-    <td width="50%">
-      <strong>任务状态</strong><br>
-      除了未完成和已完成，也支持进行中、取消、转交和待确认。<br><br>
-      <img src="media/shots/tasks.png" alt="标准和扩展 Markdown 任务状态">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <strong>代码块</strong><br>
-      30 多种语言可以高亮，每个代码块都有 Copy 按钮。<br><br>
-      <img src="media/shots/code.png" alt="带语法高亮的 SQL 和 Python 代码块">
-    </td>
-    <td width="50%">
-      <strong>GFM 表格</strong><br>
-      单元格里的粗体、斜体、代码、链接和高亮也能正常显示。<br><br>
-      <img src="media/shots/table.png" alt="渲染后的 GFM 表格">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <strong>公式</strong><br>
-      行内公式和块公式都使用 KaTeX 渲染。<br><br>
-      <img src="media/shots/math.png" alt="KaTeX 渲染的行内公式和块公式">
-    </td>
-    <td width="50%">
-      <strong>Mermaid</strong><br>
-      Mermaid 代码块显示为图表，编辑时切回源码。<br><br>
-      <img src="media/shots/mermaid.png" alt="Mermaid 流程图">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <strong>行内语法</strong><br>
-      Wikilink、标签、高亮、脚注、注释和行内代码。<br><br>
-      <img src="media/shots/inline.png" alt="Wikilink、标签、高亮、脚注和行内代码">
-    </td>
-    <td width="50%">
-      <strong>图片</strong><br>
-      支持标准 Markdown 图片和跨目录的 <code>![[embed]]</code>。<br><br>
-      <img src="media/shots/images.png" alt="从附件目录解析出的图片 embed">
-    </td>
-  </tr>
-</table>
+![KaTeX 排版的时钟条件和消息接收公式](media/shots/zh-CN/math.png)
+
+图集里还可以看到 callout、任务状态、表格、代码高亮、Mermaid 时序图和内联 SVG 的实际效果。[查看对应的中英文截图](media/shots/README.md#read-technical-markdown)
 
 引用、有序和无序列表、分隔线、Setext 标题、脚注定义以及经过清理的内联 SVG 也可以
 渲染。`%% 注释 %%` 平时隐藏，光标移进去才显示。
@@ -166,7 +110,7 @@ Webview 里的选区通常不会被 Copilot 或 Cursor 看见。Flintmark 在选
 - **Edit**：在源码编辑器中打开同一段文字；默认还会启动宿主的行内 AI 命令。
 - **Add to Chat**：把这段文字附加到宿主的聊天或 composer。
 
-![选区上方的 Edit 和 Add to Chat 按钮](media/shots/ai.png)
+![选区上方的 Edit 和 Add to Chat 按钮](media/shots/zh-CN/ai.png)
 
 VS Code 和 Cursor 常用的命令 ID 已经内置，其他宿主可以在设置中覆盖。如果按钮没有调起
 正确的命令，运行 **Flintmark: Show AI Log** 查看选区和实际调用的命令。
@@ -230,10 +174,7 @@ Flintmark 直接编辑 VS Code 的 `TextDocument`，不会另存一份笔记，�
 笔记、标签、反向链接和图片索引都是根据工作区临时生成的，随时可以重建。第一次扫描会
 分批进行，不会等整库扫完才打开编辑器；平时保存文件时，也只更新发生变化的那一篇。
 
-深浅主题截图使用的笔记是
-[media/demo/go-pipelines.md](media/demo/go-pipelines.md)。这是一篇为截图编写的演示文档，
-参考了 Go 官方博客的
-[Go Concurrency Patterns: Pipelines and cancellation](https://go.dev/blog/pipelines)。
+截图中的两篇阅读笔记及配图可直接打开。[逻辑时钟](media/demo/distributed-systems/zh-CN/逻辑时钟.md) · [Raft 日志](media/demo/distributed-systems/zh-CN/Raft%20日志.md)
 
 ## 本地开发
 
@@ -256,13 +197,7 @@ npm run test:perf
 npm run test:e2e
 ```
 
-README 里的主要截图可以用下面的命令重新生成：
-
-```sh
-npm run shots:features
-npm run shots:go-pipelines
-npm run shots:navigation
-```
+使用 VS Code 打开示例笔记所在的文件夹，即可查看双链、反向链接和图片嵌入的效果。
 
 ## 声明
 
