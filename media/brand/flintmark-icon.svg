@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Flintmark">
+<rect x="4" y="4" width="120" height="120" rx="27" fill="#20242A"/>
+<path d="M30 44 50 24H100L82 44H53V90L40 105 30 95Z" fill="#EEF0ED"/>
+<path d="M30 44 50 24 43 44V101L40 105 30 95Z" fill="#ADB5BB"/>
+<path d="M61 58H96L78 77H61Z" fill="#F2A64B"/>
+</svg>

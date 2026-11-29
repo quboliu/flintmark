@@ -121,3 +121,23 @@ The pair order makes concurrent events sortable. Their causal relationship stays
 Lamport’s paper discusses both logical order and physical clock synchronization. These notes follow the logical-clock argument.
 
 [Read the original paper](https://lamport.azurewebsites.net/pubs/time-clocks.pdf)
+
+Reading a trace
+---------------
+
+> P sends a message when its counter reads 2. Q has seen one local event. On receiving the message, Q records 3.
+
+1. Start with the **send** event on P.
+2. Follow the arrow to the *receive* event on Q.
+3. Apply `max(local, sent) + 1` at the receiver.
+
+---
+
+- A smaller number is consistent with a causal path.
+- Cross out the stronger claim: ~~every smaller timestamp caused every larger one~~.
+
+## A second paper
+
+Raft gives replicas a shared sequence of commands. Compare it with Lamport’s ordering rule in ![[Raft Log|the Raft reading note]].
+
+The [paper](https://lamport.azurewebsites.net/pubs/time-clocks.pdf) appeared in 1978. Its DOI is <https://doi.org/10.1145/359545.359563>.
