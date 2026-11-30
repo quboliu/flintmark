@@ -5,6 +5,10 @@ the editor stabilizes for the Marketplace.
 
 ## Unreleased
 
+## 0.33.5
+
+Updated the Flintmark logo.
+
 ## 0.33.4
 
 The earlier 0.33.4 release attempt did not publish because final acceptance failed. This version retains the heading and navigation fixes and includes the additional repairs below.
