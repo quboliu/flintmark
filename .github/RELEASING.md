@@ -93,6 +93,7 @@ into a clean pass.
 
 Local full acceptance remains a pre-release requirement. GitHub-hosted acceptance
 is a second independent run, including large-file editing and workspace stress.
-Editor versions are pinned in `scripts/ci/download-editor.mjs`; update those pins
-through a PR and require the complete matrix to pass. Antigravity is excluded
-because account login is outside this test scope.
+Editor versions and archive SHA-256 digests are pinned in
+`scripts/ci/editor-archives.mjs`. Update those pins through a PR and require the
+complete matrix to pass. Antigravity is excluded because account login is outside
+this test scope.
